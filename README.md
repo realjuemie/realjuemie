@@ -2,9 +2,9 @@
 
 <p align="center">部分项目由AI生成，经过调试都可以正常使用，可以自己再进行修改</p>
 
-## 项目菜单
+<h2 align="center">项目菜单</h2>
 
-<table>
+<table align="center">
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/realjuemie/NineBotPlay-Pro"><img src="https://img.shields.io/badge/NineBotPlay%20Pro-A22970?style=for-the-badge&amp;logo=swift&amp;logoColor=FFFFFF" alt="NineBotPlay Pro" /></a></p>
