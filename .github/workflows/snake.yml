@@ -1,0 +1,40 @@
+name: Generate Snake Animation
+
+on:
+  # 每天 UTC 00:00（北京时间 08:00）自动更新一次
+  schedule:
+    - cron: "0 0 * * *"
+
+  # 支持在 GitHub Actions 页面手动点击运行
+  workflow_dispatch:
+
+  # 每次向 main 分支推送代码时自动触发
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      # 生成浅色与深色两套贪吃蛇 SVG 动画
+      - name: Generate github-contribution-grid-snake.svg
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: realjuemie
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      # 将生成的 SVG 自动推送到 output 分支
+      - name: Push github-contribution-grid-snake.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
