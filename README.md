@@ -1,27 +1,27 @@
 <!-- 动态波浪页眉 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38bdae,100:70a5fd&height=220&section=header&text=Abnormal%20Cake&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%9A%A1%20Benelli%20TRK%20552X%20%F0%9F%8F%8D%EF%B8%8F%20%E6%B1%89%E5%A0%A1%20%F0%9F%90%B6&descAlignY=62&descSize=20" width="100%" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abnormal%20Cake&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=@realjuemie%20%7C%20Code%20%E2%80%A2%20AI%20%E2%80%A2%20Self-Hosted&descAlignY=62&descSize=18" width="100%" />
+</div>
 
-<!-- 动态打字机特效 -->
-<p align="center">
+<!-- 动态霓虹打字机特效 -->
+<div align="center">
   <a href="https://github.com/realjuemie">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=Hi%2C+I'm+Abnormal+Cake+(%40realjuemie)+%F0%9F%91%8B;Python+%26+JS+Developer+%7C+AI-Assisted+Creator+%F0%9F%A4%96;Benelli+TRK+552X+%E9%BB%91%E6%AD%A6%E5%A3%AB+ADV+%E9%AA%91%E6%89%8B+%F0%9F%8F%8D%EF%B8%8F;%E5%AE%B6%E6%9C%89%E4%B8%AD%E5%8D%8E%E7%94%B0%E5%9B%AD%E7%8A%AC%E3%80%8C%E6%B1%89%E5%A0%A1%E3%80%8D%E9%BB%84%E7%8B%97%E7%99%BD%E9%9D%A2%E7%AB%8B%E8%80%B3+%F0%9F%8D%94" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Abnormal+Cake+%F0%9F%91%8B;%F0%9F%A4%96+Telegram+Bots+%26+LLM+Enthusiast;%F0%9F%9B%A0%EF%B8%8F+Building+Self-Hosted+%26+Fun+Tools;Welcome+to+Fork+%26+Star+My+Repos!+%E2%9C%A8" alt="Typing SVG" />
   </a>
-</p>
+</div>
 
-<!-- 像素风头像与访问统计徽章 -->
-<p align="center">
-  <!-- 请将生成的像素风头像上传至仓库的 assets/hamburger_552x_avatar.png -->
-  <img src="./assets/hamburger_552x_avatar.png" width="190" style="border-radius: 20px;" alt="汉堡骑着黑色贝纳利552X" />
-</p>
+<!-- 个人状态徽章 -->
+<div align="center">
+  <a href="https://github.com/realjuemie?tab=followers">
+    <img src="https://img.shields.io/github/followers/realjuemie?label=Followers&style=for-the-badge&color=38BDF8&labelColor=1E293B" alt="Followers" />
+  </a>
+  <a href="https://github.com/realjuemie?tab=repositories">
+    <img src="https://img.shields.io/github/stars/realjuemie?affiliations=OWNER&style=for-the-badge&color=F59E0B&labelColor=1E293B" alt="Stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=realjuemie&label=Profile%20Views&color=10B981&style=for-the-badge" alt="Profile Views" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=realjuemie&label=Profile%20Views&color=38bdae&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/realjuemie?label=Followers&style=for-the-badge&color=70a5fd" alt="Followers" />
-  <img src="https://img.shields.io/badge/Motorcycle-Benelli%20TRK%20552X-1a1b27?style=for-the-badge&logo=motorcycle&logoColor=38bdae" alt="Benelli TRK 552X" />
-  <img src="https://img.shields.io/badge/Dog-%E6%B1%89%E5%A0%A1%20%F0%9F%8D%94-f59e0b?style=for-the-badge" alt="Hamburger" />
-</p>
+<br/>
 
 ---
 
@@ -32,87 +32,100 @@ class AbnormalCake:
     def __init__(self):
         self.username = "realjuemie"
         self.bio = "部分项目由 AI 辅助生成，均经过实测调试可正常运行，欢迎 Fork 二次修改！"
-        self.focus = ["🤖 Telegram Bots", "🧠 LLM 应用", "🛠️ 自托管小工具 (Self-Hosted)"]
-        self.motorcycle = {
-            "brand": "Benelli (贝纳利)",
-            "model": "TRK 552X",
-            "color": "Matte Black (黑武士)",
-            "type": "ADV 探险摩旅"
-        }
-        self.best_friend = {
-            "name": "汉堡 (Hamburger)",
-            "breed": "中华田园犬 (黄狗白面 · 立耳)",
-            "skill": "治愈一切写代码和调 Bug 带来的 emo 🍔"
-        }
+        self.focus = [
+            "🤖 Telegram Bots",
+            "🧠 LLM 应用与自动化",
+            "🛠️ 自托管实用小工具 (Self-Hosted)"
+        ]
 
     def say_hi(self):
-        print("欢迎来到我的 GitHub！一起折腾代码、聊聊摩旅，或者吸狗吧！")
+        print("欢迎来到我的 GitHub！一起折腾有趣的代码和 AI 项目吧 🚀")
 ```
 
 ---
 
 ### 🚀 精选项目 (Featured Projects)
 
-<p align="center">
-  <a href="https://github.com/realjuemie/Telegram_LLM_Bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=realjuemie&repo=Telegram_LLM_Bot&theme=tokyonight&hide_border=true" alt="Telegram_LLM_Bot" />
-  </a>
-  <a href="https://github.com/realjuemie/XGlow">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=realjuemie&repo=XGlow&theme=tokyonight&hide_border=true" alt="XGlow" />
-  </a>
-  <a href="https://github.com/realjuemie/vthumb-telegram-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=realjuemie&repo=vthumb-telegram-bot&theme=tokyonight&hide_border=true" alt="vthumb-telegram-bot" />
-  </a>
-  <a href="https://github.com/realjuemie/TG-Local-Releases">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=realjuemie&repo=TG-Local-Releases&theme=tokyonight&hide_border=true" alt="TG-Local-Releases" />
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/realjuemie/Telegram_LLM_Bot">Telegram_LLM_Bot</a></h4>
+      <p>集成大语言模型的 Telegram 机器人，支持便捷的 AI 对话与自定义交互。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/realjuemie/Telegram_LLM_Bot?style=flat-square&color=F59E0B&labelColor=1E293B" alt="stars" />
+        <img src="https://img.shields.io/github/forks/realjuemie/Telegram_LLM_Bot?style=flat-square&color=38BDF8&labelColor=1E293B" alt="forks" />
+        <img src="https://img.shields.io/github/languages/top/realjuemie/Telegram_LLM_Bot?style=flat-square&color=10B981&labelColor=1E293B" alt="lang" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>✨ <a href="https://github.com/realjuemie/XGlow">XGlow</a></h4>
+      <p>轻量高效的实用小工具项目，经过实测调试，开箱即用。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/realjuemie/XGlow?style=flat-square&color=F59E0B&labelColor=1E293B" alt="stars" />
+        <img src="https://img.shields.io/github/forks/realjuemie/XGlow?style=flat-square&color=38BDF8&labelColor=1E293B" alt="forks" />
+        <img src="https://img.shields.io/github/languages/top/realjuemie/XGlow?style=flat-square&color=10B981&labelColor=1E293B" alt="lang" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎬 <a href="https://github.com/realjuemie/vthumb-telegram-bot">vthumb-telegram-bot</a></h4>
+      <p>专注于视频缩略图处理与生成的 Telegram 实用机器人。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/realjuemie/vthumb-telegram-bot?style=flat-square&color=F59E0B&labelColor=1E293B" alt="stars" />
+        <img src="https://img.shields.io/github/forks/realjuemie/vthumb-telegram-bot?style=flat-square&color=38BDF8&labelColor=1E293B" alt="forks" />
+        <img src="https://img.shields.io/github/languages/top/realjuemie/vthumb-telegram-bot?style=flat-square&color=10B981&labelColor=1E293B" alt="lang" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/realjuemie/TG-Local-Releases">TG-Local-Releases</a></h4>
+      <p>Telegram 本地化发布与资源管理工具，适合自托管部署。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/realjuemie/TG-Local-Releases?style=flat-square&color=F59E0B&labelColor=1E293B" alt="stars" />
+        <img src="https://img.shields.io/github/forks/realjuemie/TG-Local-Releases?style=flat-square&color=38BDF8&labelColor=1E293B" alt="forks" />
+        <img src="https://img.shields.io/github/languages/top/realjuemie/TG-Local-Releases?style=flat-square&color=10B981&labelColor=1E293B" alt="lang" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠️ 技术栈与工具 (Tech Stack)
 
-<p align="center">
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,html,css,androidstudio,docker,linux,git,github,vscode&perline=6" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,html,css,bots,docker,linux,git,github,vscode&perline=6&theme=dark" alt="Tech Stack" />
   </a>
-</p>
+</div>
 
 ---
 
-### 📊 GitHub 数据面板 (GitHub Stats)
+### 📊 GitHub 连续提交与活跃度 (Stats & Activity)
 
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=realjuemie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realjuemie&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=realjuemie&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=realjuemie&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<br/>
 
----
-
-### 📈 活跃度曲线 (Activity Graph)
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=realjuemie&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity Graph" />
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=realjuemie&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+</div>
 
 ---
 
 ### 🐍 贡献图贪吃蛇 (Contribution Snake)
 
-<p align="center">
-  <!-- 配置好 GitHub Actions 后自动生成动态贪吃蛇 -->
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/realjuemie/realjuemie/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/realjuemie/realjuemie/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/realjuemie/realjuemie/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/realjuemie/realjuemie/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</p>
+</div>
 
 <!-- 动态波浪页脚 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:38bdae,100:1a1b27&height=120&section=footer" width="100%" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+</div>
